@@ -960,3 +960,103 @@ fieldset legend { padding: 0; margin-bottom: 10px; }
 }
 .hh-grid { display: grid; gap: 8px 40px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .contact-line div > a { display: inline-block; padding: 12px 0; margin: -12px 0; }
+
+
+/* ==========================================================================
+   Lake blue theme — slate blue drawn from the Surfside badge (#2e4553 / #537d95)
+   ========================================================================== */
+:root {
+  --bg: #0e1c28;
+  --bg-2: #132838;
+  --bg-3: #1b3648;
+  --card: #143044;
+  --line: rgba(186, 214, 230, 0.16);
+  --line-2: rgba(186, 214, 230, 0.32);
+  --lake: #537d95;
+  --lake-2: #6f9bb3;
+  --lake-light: #b7d4e4;
+  --navy: #123044;
+  --navy-deep: #0a1824;
+}
+
+html { background: var(--bg); }
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(1100px 620px at 88% -8%, rgba(83, 125, 149, 0.38), transparent 62%),
+    radial-gradient(900px 520px at -12% 28%, rgba(46, 69, 83, 0.55), transparent 64%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .045 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.site-header {
+  background: rgba(16, 42, 60, 0.92);
+  border-bottom-color: rgba(143, 184, 206, 0.18);
+}
+.site-header.is-scrolled {
+  background: rgba(12, 34, 50, 0.96);
+  border-bottom-color: rgba(143, 184, 206, 0.28);
+}
+.primary-nav a::after { background: var(--lake-2); }
+.header-cta-reserve { border-color: rgba(183, 212, 228, 0.85); }
+.header-cta-reserve:hover { background: var(--lake-light); color: #0d2433; border-color: var(--lake-light); }
+.header-cta-reserve[aria-current="page"] {
+  background: var(--lake-light);
+  color: #0d2433;
+  border-color: var(--lake-light);
+  box-shadow: 0 0 0 2px rgba(183, 212, 228, 0.45);
+}
+
+.mobile-menu { background: rgba(10, 28, 42, 0.98); }
+.mm-links a[aria-current="page"] { color: var(--lake-light); }
+.mm-actions .btn-outline[aria-current="page"] { background: var(--lake-light); color: #0d2433; border-color: var(--lake-light); }
+
+.hero-home {
+  background:
+    radial-gradient(900px 480px at 12% 20%, rgba(83, 125, 149, 0.42), transparent 68%),
+    linear-gradient(180deg, rgba(18, 48, 68, 0.55), transparent 78%);
+}
+.hero-media::after {
+  background: radial-gradient(closest-side, rgba(83, 125, 149, 0.55), transparent);
+}
+
+.section-alt {
+  background: linear-gradient(180deg, #143246, #102838);
+  border-block-color: rgba(143, 184, 206, 0.22);
+}
+
+.address-strip {
+  background: #1d4a63;
+  color: #f4f8fb;
+}
+.address-strip a:hover { color: #d7ebf5; }
+.address-strip .sep { color: var(--lake-light); }
+.address-strip svg { color: #f4f8fb; opacity: .9; }
+
+.page-hero-bg::after {
+  background:
+    linear-gradient(180deg, rgba(14, 36, 52, 0.62), var(--bg) 96%),
+    linear-gradient(90deg, rgba(12, 34, 50, 0.92), rgba(46, 69, 83, 0.25) 72%);
+}
+
+.jump-nav,
+.order-tabs {
+  background: rgba(14, 36, 52, 0.96);
+  border-bottom-color: rgba(143, 184, 206, 0.22);
+}
+
+.quote { border-left-color: var(--lake-2); background: rgba(83, 125, 149, 0.12); }
+.menu-section-head .h2::after { background: linear-gradient(90deg, var(--lake-2), transparent); }
+
+.cta-band {
+  background:
+    linear-gradient(100deg, rgba(10, 32, 48, 0.94), rgba(29, 74, 99, 0.62)),
+    url("media/bar-taps.jpg") center/cover;
+}
+
+.footer-col h2 { color: var(--lake-light); }
+.footer-col a:hover { color: var(--lake-light); }
+.site-footer {
+  background: var(--navy-deep);
+  border-top: 1px solid rgba(143, 184, 206, 0.28);
+}
+.link-arrow { color: var(--lake-light); }
