@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Reserve a Table | Surfside Bar &amp; Grill</title>
+<meta name="description" content="Reserve a table at Surfside Bar &amp; Grill in Mound, MN — main dining, bar or patio.">
+<meta name="theme-color" content="#121110">
+<meta property="og:title" content="Reserve a Table | Surfside Bar &amp; Grill">
+<meta property="og:description" content="Reserve a table at Surfside Bar &amp; Grill in Mound, MN — main dining, bar or patio.">
+<meta property="og:image" content="media/burger.jpg">
+<link rel="icon" type="image/png" href="media/favicon.png">
+<link rel="apple-touch-icon" href="media/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow:ital,wght@0,400;0,500;0,600;1,400&amp;family=Oswald:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="page-reservations">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Surfside Bar &amp; Grill — home">
+      <img src="media/logo-white.png" alt="Surfside Bar &amp; Grill, Mound, MN" width="1500" height="819">
+    </a>
+    <nav class="primary-nav" aria-label="Primary">
+      <ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="order.html">Order Online</a></li><li><a href="reservations.html" aria-current="page">Reservations</a></li><li><a href="specials.html">Specials</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+19522831136"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>(952) 283-1136</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-toggle><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+  <div class="mobile-menu-inner">
+    <nav aria-label="Mobile">
+      <ul class="mm-links"><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="order.html">Order Online</a></li><li><a href="reservations.html" aria-current="page">Reservations</a></li><li><a href="specials.html">Specials</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+    <div class="mm-actions">
+      <a class="btn" href="order.html">Order Online</a>
+      <a class="btn btn-outline" href="reservations.html">Reserve</a>
+    </div>
+    <div class="mm-meta">
+      <p class="status-pill" data-open-status></p>
+      <p><a href="tel:+19522831136">(952) 283-1136</a><br>2544 Commerce Blvd, Mound, MN 55364</p>
+    </div>
+  </div>
+</div>
+<main id="main">
+<div class="container">
+  <div class="res-wrap">
+    <div class="res-head">
+      <p class="eyebrow center">Surfside Bar &amp; Grill &middot; Mound</p>
+      <h1 class="h1">Reserve a Table</h1>
+      <ol class="stepper-nav" aria-label="Reservation steps" data-steps>
+        <li class="step-pill is-active" data-step-pill="1"><span class="num">1</span><span class="lbl">When</span></li>
+        <li class="step-pill" data-step-pill="2"><span class="num">2</span><span class="lbl">Who</span></li>
+        <li class="step-pill" data-step-pill="3"><span class="num">3</span><span class="lbl">Confirm</span></li>
+      </ol>
+    </div>
+
+    <!-- STEP 1: WHEN -->
+    <section class="res-card" data-step="1" aria-labelledby="s1-title">
+      <h2 id="s1-title" tabindex="-1">Date &amp; Time</h2>
+      <p class="res-sub">Pick a date, party size and time.</p>
+
+      <div class="field">
+        <label for="r-date">Date</label>
+        <input id="r-date" type="date" required data-label="Date">
+        <p class="muted small" style="margin:0" data-day-hours></p>
+      </div>
+
+      <fieldset>
+        <legend>Party Size</legend>
+        <div class="party-grid" data-party role="group" aria-label="Party size"></div>
+        <p class="party-note" data-party-note></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Seating Preference</legend>
+        <div class="seat-list" role="radiogroup" aria-label="Seating preference">
+          <label class="choice-card"><input type="radio" name="seating" value="No preference" checked><strong>No preference</strong><span>Best available table</span></label>
+          <label class="choice-card"><input type="radio" name="seating" value="Main Dining"><strong>Main Dining</strong><span>Booths &amp; tables</span></label>
+          <label class="choice-card"><input type="radio" name="seating" value="Bar"><strong>Bar</strong><span>Close to the taps &amp; TVs</span></label>
+          <label class="choice-card"><input type="radio" name="seating" value="Patio"><strong>Patio</strong><span>Weather permitting</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend data-slot-legend>Time</legend>
+        <div data-slots></div>
+        <div class="slot-legend" aria-hidden="true"><span>Open</span><span style="color:var(--ember-2)">Limited = only a few tables left</span></div>
+      </fieldset>
+
+      <p class="res-error" data-s1-error role="alert"></p>
+      <div class="res-actions">
+        <button type="button" class="btn push" data-next="2">Continue &rarr;</button>
+      </div>
+    </section>
+
+    <!-- STEP 2: WHO -->
+    <section class="res-card" data-step="2" aria-labelledby="s2-title" hidden>
+      <h2 id="s2-title" tabindex="-1">Your Details</h2>
+      <p class="res-sub" data-s2-sub></p>
+      <form id="res-form" data-validate novalidate>
+        <div class="field"><label for="r-name">Full name</label><input id="r-name" name="name" type="text" autocomplete="name" required data-label="Name"></div>
+        <div class="field-row">
+          <div class="field"><label for="r-phone">Mobile phone</label><input id="r-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required data-label="Phone" placeholder="(952) 555-0123"></div>
+          <div class="field"><label for="r-email">Email</label><input id="r-email" name="email" type="email" autocomplete="email" required data-label="Email" placeholder="you@example.com"></div>
+        </div>
+        <div class="field">
+          <label for="r-occasion">Occasion <span class="optional">(optional)</span></label>
+          <select id="r-occasion" name="occasion">
+            <option value="">None</option>
+            <option>Birthday</option>
+            <option>Anniversary</option>
+            <option>Date night</option>
+            <option>Game day</option>
+            <option>Business</option>
+            <option>Celebration</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="r-notes">Special requests <span class="optional">(optional)</span></label>
+          <textarea id="r-notes" name="notes" maxlength="300" placeholder="High chair, accessibility needs, near a TV for the game…"></textarea>
+        </div>
+        <div class="res-actions">
+          <button type="button" class="btn btn-outline" data-next="1">&larr; Back</button>
+          <button type="submit" class="btn">Review &rarr;</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- STEP 3: CONFIRM -->
+    <section class="res-card" data-step="3" aria-labelledby="s3-title" hidden>
+      <h2 id="s3-title" tabindex="-1">Confirm Reservation</h2>
+      <p class="res-sub">Please make sure everything looks right.</p>
+      <div data-review></div>
+      <p class="res-error" data-s3-error role="alert"></p>
+      <div class="res-actions">
+        <button type="button" class="btn btn-outline" data-next="2">&larr; Back</button>
+        <button type="button" class="btn" data-confirm>Confirm Reservation</button>
+      </div>
+    </section>
+
+    <!-- DONE -->
+    <section data-step="4" hidden></section>
+
+    <p class="res-foot-note">Tables are held 15 minutes past your reservation time.<br>Planning a bigger event? Ask about our <a href="contact.html#inquiry" style="color:var(--ember-2)">sports &amp; entertainment room</a>.</p>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="Surfside Bar &amp; Grill — home"><img src="media/logo-white.png" alt="Surfside Bar &amp; Grill" width="1500" height="819" loading="lazy"></a>
+        <p>Lake Minnetonka&rsquo;s neighborhood bar &amp; grill. Locally owned and family operated in Mound since April 2016.</p>
+        <p class="status-pill" data-open-status></p>
+      </div>
+      <div class="footer-col">
+        <h2>Visit</h2>
+        <address>
+          <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=2544+Commerce+Blvd,+Mound,+MN+55364" target="_blank" rel="noopener">2544 Commerce Blvd<br>Mound, MN 55364</a></p>
+          <p><a href="tel:+19522831136">(952) 283-1136</a></p>
+          <p><a href="https://www.instagram.com/surfsidebargrill/" target="_blank" rel="noopener">Instagram @surfsidebargrill</a></p>
+        </address>
+      </div>
+      <div class="footer-col f-hours">
+        <h2>Bar Hours</h2>
+        <div><span>Mon – Thu</span><span>3 PM – 10 PM</span></div>
+        <div><span>Friday</span><span>3 PM – 1 AM</span></div>
+        <div><span>Sat – Sun</span><span>11 AM – 1 AM</span></div>
+        <p class="small muted" style="margin-top:10px">Kitchen closes earlier &middot; <a href="contact.html">full hours</a></p>
+      </div>
+      <nav class="footer-col" aria-label="Footer">
+        <h2>Explore</h2>
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="order.html">Order Online</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="specials.html">Specials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> Surfside Bar &amp; Grill &middot; Mound, Minnesota</p>
+      <p class="demo-note">Website concept/demo by Supire AI — not the official Surfside Bar &amp; Grill website.</p>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/reservations.js"></script>
+</body>
+</html>
